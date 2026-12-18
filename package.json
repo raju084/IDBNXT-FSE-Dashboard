@@ -1,0 +1,13 @@
+{
+  "name": "service-ops-dashboard",
+  "version": "1.0.0",
+  "description": "Morning operations dashboard for 30-day service usage, health, cost, and degradation signals.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
